@@ -1,0 +1,25 @@
+{
+  "policy": "models/main/pilot.ts",
+  "seed": 3826191,
+  "batch": 64,
+  "seconds": 180,
+  "settle": 10,
+  "sequence": false,
+  "straight": false,
+  "results": [
+    {
+      "tracked": 64,
+      "reversed": 0,
+      "target": 10.0,
+      "starts": 64,
+      "survived": 64,
+      "contact": 0,
+      "miss": 0,
+      "gates": 154.46875,
+      "duration_s": 180.0,
+      "measured": 64,
+      "vx": 9.621855085784313,
+      "mae": 0.3781467811734069
+    }
+  ]
+}

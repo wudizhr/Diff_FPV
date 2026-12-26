@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="470" viewBox="0 0 1680 470" role="img" aria-label="Diff FPV">
+  <title>Diff FPV</title>
+  <rect width="1680" height="470" fill="#09192C"/>
+  <g transform="translate(39 134)">
+  <g id="gate-d" transform="matrix(.57 0 -.045 .590643 5.015 -112.813)">
+    <path fill="#30F1C6" d="M204 191H516C599 191 646 248 620 331L588 433C570 493 520 533 453 533H175Q203 486 291 429L281 461H448Q495 461 510 414L535 329C548 287 532 264 495 264H334L303 371Q242 393 193 420L242 256Z"/>
+    <path fill="#F4FAFF" d="M94 521C172 424 315 371 451 343L417 320L518 331L436 390L454 351C334 386 216 445 166 521Z"/>
+  </g>
+  <g transform="matrix(1 0 -.375 1 164 0)" fill-rule="evenodd">
+    <g id="iff" fill="#F4FAFF">
+      <path d="M234 0H303V202H234Z"/>
+      <path d="M325 0H496V55H394V81H484V135H394V202H325Z"/>
+      <path d="M516 0H687V55H585V81H675V135H585V202H516Z"/>
+    </g>
+    <g id="fpv" fill="#30F1C6">
+      <path d="M746 0H917V55H815V81H905V135H815V202H746Z"/>
+      <path d="M937 0H1075Q1134 0 1134 57V81Q1134 138 1075 138H1006V202H937ZM1006 53V86H1055Q1069 86 1069 73V66Q1069 53 1055 53Z"/>
+      <path d="M1143 0H1216L1274 129L1330 0H1403L1310 202H1235Z"/>
+    </g>
+  </g>
+  </g>
+</svg>

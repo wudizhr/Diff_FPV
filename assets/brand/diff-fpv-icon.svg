@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Diff FPV">
+  <title>Diff FPV</title>
+  <rect width="640" height="640" rx="134" fill="#09192C"/>
+  <g transform="translate(-40 -42)">
+  <g id="gate">
+    <path fill="#30F1C6" d="M204 191H516C599 191 646 248 620 331L588 433C570 493 520 533 453 533H175Q203 486 291 429L281 461H448Q495 461 510 414L535 329C548 287 532 264 495 264H334L303 371Q242 393 193 420L242 256Z"/>
+    <path fill="#F4FAFF" d="M94 521C172 424 315 371 451 343L417 320L518 331L436 390L454 351C334 386 216 445 166 521Z"/>
+  </g>
+  
+  </g>
+</svg>

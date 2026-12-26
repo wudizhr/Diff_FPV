@@ -1,0 +1,11 @@
+/build*/
+/local.yaml
+/local.yaml.tmp
+*.bmp
+*.pfm
+/scores.yaml
+/scores.yaml.tmp
+__pycache__/
+*.pyc
+/runs/
+/.pytest_cache/

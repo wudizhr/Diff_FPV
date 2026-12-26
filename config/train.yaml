@@ -1,0 +1,48 @@
+# Three-stage differentiable curriculum, 60 Hz control and physics.
+train:
+  physics_hz: 60
+  seed: 725
+  batch: 128
+  flying_fraction: 0.75
+  approach_steps: 3000
+  speed_steps: 7200
+  iterations: 400
+  rollout: 300
+  window: 50
+  stride: 25
+  lr: 0.0000007
+  grad_clip: 1.0
+  save_every: 40
+  eval_steps: 1800
+  cuda_graph: true
+policy:
+  type: cnn_mlp
+  reference_speed: 10.0   # default inference and evaluation command, m/s
+  speed_range: [3.0, 20.0]
+  feature_dim: 192
+  width: 32
+  height: 18
+  samples_per_axis: 2
+  hidden: [192, 128]
+  max_rate: 2.5
+loss:
+  alignment: 2.0
+  aperture: 5.0
+  coordination: 0.45
+  braking: 0.2
+  progress: 2.0
+  floor: 3.0
+  attitude: 0.04
+  smooth: 0.04
+# Reproduce the training lens without relying on local radio or camera preferences.
+flight:
+  camera: {width: 1280, height: 720, fov: 105, tilt: 15, grayscale: true}
+  dynamics:
+    mass: 1.0
+    thrust_max: 24.0
+    tau_rate: 0.035
+    tau_thrust: 0.04
+    linear_drag: 0.275
+    wind: [0, 0, 0]
+    radii: [0.17, 0.15, 0.075]
+  random: {count: 9, spacing: 11, lateral: 4, width: 3.8, height: 3.2}
